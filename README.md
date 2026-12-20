@@ -1,1 +1,1 @@
-# data-engineering-journey
+Started 21 Dec 2026. Learning SQL, Python and data pipelines.
