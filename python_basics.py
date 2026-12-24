@@ -59,3 +59,17 @@ scores = {"Anu": 72, "Kiran": 64, "Sita": 90}
 print(average(scores.values()))
 print(topper(scores))
 print(passed(scores, 70))
+
+bills = [("Ravi", 250), ("Anu", 400), ("Ravi", 150)]
+totals = {}
+
+bills.append(("Sita", 300))
+bills.append(("Anu", 100))
+
+for name, amount in bills:
+    if name in totals:
+        totals[name] += amount
+    else:
+        totals[name] = amount
+
+print(totals)
